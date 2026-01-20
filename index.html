@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Love Messages 💖</title>
+    <style>
+        body {
+            background-color: #fff0f6;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 50px;
+        }
+        h1 {
+            color: #c9184a;
+        }
+        img {
+            width: 200px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        .btn {
+            display: block;
+            margin: 10px auto;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 12px;
+            background-color: #ff4d6d;
+            color: white;
+            width: 240px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #d6336c;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="msg">Tap a button 💕</h1>
+
+    <img id="gif" src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+
+    <button class="btn" onclick="m1()">Love You 💖</button>
+    <button class="btn" onclick="m2()">Miss You 🥺</button>
+    <button class="btn" onclick="m3()">Smile 😊</button>
+    <button class="btn" onclick="m4()">Always 🌸</button>
+    <button class="btn" onclick="m5()">Special 💫</button>
+
+    <script>
+        function m1() {
+            document.getElementById("msg").innerHTML = "Love you so much 💖";
+            document.getElementById("gif").src = "https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif";
+        }
+
+        function m2() {
+            document.getElementById("msg").innerHTML = "Missing you badly 🥺💗";
+            document.getElementById("gif").src = "https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif";
+        }
+
+        function m3() {
+            document.getElementById("msg").innerHTML = "Your smile makes everything better 😊";
+            document.getElementById("gif").src = "https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif";
+        }
+
+        function m4() {
+            document.getElementById("msg").innerHTML = "Always thinking of you 🌸💞";
+            document.getElementById("gif").src = "https://media.giphy.com/media/xT0xeJpnrWC4XWblEk/giphy.gif";
+        }
+
+        function m5() {
+            document.getElementById("msg").innerHTML = "You are truly special 💫❤️";
+            document.getElementById("gif").src = "https://media.giphy.com/media/l0MYGb1LuZ3n7dRnO/giphy.gif";
+        }
+    </script>
+
+</body>
+      </html>
